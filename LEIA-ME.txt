@@ -1,0 +1,4 @@
+EDIÇÃO 12.2 — Guardiões em movimento
+Extraia o ZIP e envie TODOS os arquivos soltos para a raiz do jogo no GitHub Pages. Não precisa criar pastas. Abra com ?v=122.
+Guardiões patrulham a região central e iniciam combate por proximidade; fuga desativada. Se tentar sair após os 3 mecanismos, o combate é obrigatório. Os terminais foram numerados e desenhados sobre a vegetação; árvores que cobriam mecanismos foram removidas.
+Salvamento e campanha anteriores preservados.
